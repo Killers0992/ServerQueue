@@ -4,3 +4,7 @@
 Requirements
 - API LabAPI 2.0.1 ( download it from releases )
 - Server on 15.0 public-beta
+
+How to install?
+- Download ``LabApi.dll`` from releases and replace it in ``SCPSL_Data/Managed``
+- Download ``ServerQueue.dll`` and put in LabApi plugins
